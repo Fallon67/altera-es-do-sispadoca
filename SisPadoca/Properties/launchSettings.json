@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "SisPadoca": {
+      "commandName": "Project",
+      "launchBrowser": false,
+      "nativeDebugging": false
+    }
+  }
+}
